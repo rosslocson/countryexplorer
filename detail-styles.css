@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    min-height: 100vh;
+}
+
+/* Header Styles */
+header {
+    background-color: #333;
+    color: white;
+    padding: 32px 6px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    width: 100%;
+}
+
+.header-icon {
+    width: 102px;
+    height: auto;
+}
+
+header h1 {
+    font-size: 32px;
+    font-weight: normal;
+}
+
+/* Back Button Styles */
+.back-button-container {
+    padding: 30px 40px 20px 40px;
+}
+
+#back-btn {
+    background-color: #f3f3f3;
+    color: #333333;
+    border: 1px solid #333;
+    padding: 10px 30px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+#back-btn:hover {
+    background-color: #e0e0e0;
+}
+
+/* Detail Container */
+.detail-container {
+    padding: 20px 40px 40px 40px;
+}
+
+.detail-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    max-width: 1400px;
+    margin: 0 auto;
+    align-items: center;
+}
+
+/* Flag Section */
+.flag-section {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.flag-section img {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Info Section */
+.info-section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.info-section h2 {
+    font-size: 32px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.info-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.info-label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.info-value {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .detail-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+    
+    .flag-section img {
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 768px) {
+    .detail-container {
+        padding: 20px;
+    }
+    
+    .back-button-container {
+        padding: 20px;
+    }
+    
+    .detail-content {
+        gap: 30px;
+    }
+    
+    .flag-section img {
+        max-width: 100%;
+    }
+    
+    .info-section h2 {
+        font-size: 24px;
+    }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Country Details - Country Explorer</title>
+    <link rel="stylesheet" href="detail-styles.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <img src="assets/world.png" alt="World Globe" class="header-icon">
+        <h1>Country Explorer</h1>
+    </header>
+
+    <!-- Back Button -->
+    <div class="back-button-container">
+        <button id="back-btn">← Back</button>
+    </div>
+
+    <!-- Country Details Container -->
+    <main class="detail-container">
+        <div class="detail-content">
+            <!-- Flag Section -->
+            <div class="flag-section">
+                <img id="country-flag" src="" alt="Country Flag">
+            </div>
+
+            <!-- Info Section -->
+            <div class="info-section">
+                <h2 id="country-name"></h2>
+
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Population:</span>
+                        <span id="country-population" class="info-value"></span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Region:</span>
+                        <span id="country-region" class="info-value"></span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Sub Region:</span>
+                        <span id="country-subregion" class="info-value"></span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Capital:</span>
+                        <span id="country-capital" class="info-value"></span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Currencies:</span>
+                        <span id="country-currencies" class="info-value"></span>
+                    </div>
+
+                    <div class="info-item">
+                        <span class="info-label">Languages:</span>
+                        <span id="country-languages" class="info-value"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Script -->
+    <script src="detail.js"></script>
+</body>
+
+</html>
